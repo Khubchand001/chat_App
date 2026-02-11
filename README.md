@@ -1,16 +1,35 @@
-# chat_app
+# 🤖 Elxer Support – AI Chat App
 
-A new Flutter project.
+A Flutter-based AI chat application powered by **Google Gemini** and **FastAPI**.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- 💬 Real-time AI chat
+- 📸 Camera image capture
+- 👁 Gemini Vision (image analysis)
+- 🧠 Smart assistant responses
+- 🔄 Typing indicator
+- 📱 Clean modern UI
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠 Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Frontend
+- Flutter
+- Dart
+- HTTP
+- Image Picker
+
+### Backend
+- FastAPI
+- Google Gemini (1.5 Flash)
+- Python
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Start Backend
+```bash
+uvicorn main:app --host 0.0.0.0 --port 8000
